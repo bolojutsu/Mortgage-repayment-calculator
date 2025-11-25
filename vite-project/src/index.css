@@ -1,0 +1,274 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+}
+
+.main-background {
+  background-color: hsl(202, 86%, 94%);
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1200px;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.section1-background {
+  background-color: hsl(0, 0%, 100%);
+  padding: 2rem;
+}
+
+.section1-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.section1-header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: hsl(202, 55%, 16%);
+}
+
+.clear-all {
+  color: hsl(200, 26%, 54%);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+
+.clear-all:hover {
+  color: hsl(202, 55%, 16%);
+}
+
+.main-form {
+  width: 100%;
+}
+
+.main-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.Mortgage-Amount,
+.Mortgage-Term,
+.Interest-Rate {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.Mortgage-Amount label,
+.Mortgage-Term label,
+.Interest-Rate label {
+  font-weight: 500;
+  color: hsl(202, 55%, 16%);
+  font-size: 0.875rem;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.currency-symbol {
+  position: absolute;
+  left: 1rem;
+  color: hsl(200, 26%, 54%);
+  font-weight: 500;
+  z-index: 1;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid hsl(203, 41%, 72%);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(202, 55%, 16%);
+  transition: border-color 0.2s;
+}
+
+.Mortgage-Amount .input-wrapper input {
+  padding-left: 2.5rem;
+}
+
+.Mortgage-Term .input-wrapper input,
+.Interest-Rate .input-wrapper input {
+  padding-right: 4rem;
+}
+
+.input-wrapper input:focus {
+  outline: none;
+  border-color: hsl(61, 70%, 52%);
+}
+
+.input-unit {
+  position: absolute;
+  right: 1rem;
+  color: hsl(200, 26%, 54%);
+  font-weight: 500;
+  font-size: 0.875rem;
+  pointer-events: none;
+}
+
+.term-rate {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.Mortgage-Type {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.Mortgage-Type label {
+  font-weight: 500;
+  color: hsl(202, 55%, 16%);
+  font-size: 0.875rem;
+}
+
+.mortgage-type-options {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.mortgage-type-btn {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  border: 1px solid hsl(203, 41%, 72%);
+  border-radius: 8px;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(202, 55%, 16%);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.mortgage-type-btn:hover {
+  border-color: hsl(61, 70%, 52%);
+}
+
+.mortgage-type-btn.active {
+  background-color: hsl(61, 70%, 52%);
+  border-color: hsl(61, 70%, 52%);
+  color: hsl(202, 55%, 16%);
+}
+
+.calculate-btn {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background-color: hsl(61, 70%, 52%);
+  border: none;
+  border-radius: 8px;
+  color: hsl(202, 55%, 16%);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s;
+  margin-top: 0.5rem;
+}
+
+.calculate-btn:hover {
+  background-color: hsl(61, 65%, 48%);
+}
+
+.calculate-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.section2-background {
+  background-color: hsl(202, 55%, 16%);
+  padding: 2rem;
+  color: hsl(0, 0%, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.results-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: hsl(0, 0%, 100%);
+  margin: 0;
+}
+
+.results-intro {
+  font-size: 0.875rem;
+  color: hsl(203, 41%, 72%);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.results-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.result-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.result-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: hsl(203, 41%, 72%);
+}
+
+.result-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: hsl(61, 70%, 52%);
+  line-height: 1.2;
+}
+
+.result-value.monthly {
+  font-size: 3rem;
+}
+
+.result-value.total {
+  font-size: 2rem;
+}
